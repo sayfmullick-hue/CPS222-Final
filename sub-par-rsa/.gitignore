@@ -18,6 +18,3 @@ coverage/
 
 # VS Code local settings
 .vscode/
-
-#Ignore valgrind error text files
-*.txt
