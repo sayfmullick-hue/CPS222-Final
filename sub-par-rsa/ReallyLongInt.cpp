@@ -524,7 +524,7 @@ ReallyLongInt& ReallyLongInt::operator++()
    return *this;
 }
 
-ReallyLongInt ReallyLongInt::operator++(int dummy)
+ReallyLongInt ReallyLongInt::operator++(int)
 {
    ReallyLongInt tmp(*this);
    *this += 1;
@@ -537,7 +537,7 @@ ReallyLongInt& ReallyLongInt::operator--()
    return *this;
 }
 
-ReallyLongInt ReallyLongInt::operator--(int dummy)
+ReallyLongInt ReallyLongInt::operator--(int )
 {
    ReallyLongInt tmp(*this);
    *this -= 1;

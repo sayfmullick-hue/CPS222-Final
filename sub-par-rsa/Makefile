@@ -1,4 +1,4 @@
-
+CXXFLAGS = -Wall -Wextra -Wshadow -g
 
 all: decrypt encrypt keygen
 
