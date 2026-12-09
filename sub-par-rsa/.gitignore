@@ -1,2 +1,19 @@
-.vscode/
+# Compiled executables
+decrypt
+encrypt
+keygen
+ReallyLongIntTests
+numberTheoryTests
+
+# Compiled object and coverage files
+*.o
+*.gcda
+*.gcno
+*.gcov
+*.info
+coverage/
+
+# Windows Zone.Identifier metadata files
 *:Zone.Identifier
+# VS Code local settings
+.vscode/
