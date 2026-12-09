@@ -15,5 +15,9 @@ coverage/
 
 # Windows Zone.Identifier metadata files
 *:Zone.Identifier
+
 # VS Code local settings
 .vscode/
+
+#Ignore valgrind error text files
+*.txt
