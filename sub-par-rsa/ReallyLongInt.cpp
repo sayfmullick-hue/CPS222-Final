@@ -250,7 +250,7 @@ ReallyLongInt ReallyLongInt::absSub(const ReallyLongInt& other) const
    char borrow = 0;
    for(unsigned place = 1; place <= newSize; place++)
    {
-      char sub = -borrow;
+      signed char sub = -borrow;
       if(place <= topSize)
       {
 	 sub += top[topSize - place];
