@@ -17,10 +17,10 @@ ReallyLongInt.o: ReallyLongInt.cpp ReallyLongInt.h
 	g++ $(CXXFLAGS) -c ReallyLongInt.cpp
 
 ReallyLongInt_CATCH_TESTS: test/ReallyLongInt_CATCH_TESTS.cpp ReallyLongInt.cpp ReallyLongInt.h test/catch.hpp
-	g++ $(CXXFLAGS)-g --coverage -o ReallyLongIntTests test/ReallyLongInt_CATCH_TESTS.cpp ReallyLongInt.cpp
+	g++ $(CXXFLAGS) --coverage -o ReallyLongIntTests test/ReallyLongInt_CATCH_TESTS.cpp ReallyLongInt.cpp
 
 numberTheory_CATCH_TESTS: test/numberTheory_CATCH_TESTS.cpp numberTheory.tpp numberTheory.h ReallyLongInt.o test/catch.hpp
-	g++ $(CXXFLAGS)-g --coverage -o numberTheoryTests test/numberTheory_CATCH_TESTS.cpp ReallyLongInt.o
+	g++ $(CXXFLAGS) --coverage -o numberTheoryTests test/numberTheory_CATCH_TESTS.cpp ReallyLongInt.o
 
 clean:
 	rm -f *.o decrypt encrypt keygen ReallyLongIntTests numberTheoryTests
